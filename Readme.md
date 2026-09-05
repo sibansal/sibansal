@@ -1,78 +1,100 @@
-# 👋 Welcome to My GitHub Profile!
-## About Me
-Hello, fellow developers! I'm a software engineer currently working with Nokia. 💻 I have a passion for building programs and tools that solve real-world problems. While I may not be very active in the open-source community, I'm constantly honing my skills and expanding my knowledge to deliver high-quality software solutions.
+# 👋 Hi, I'm Simran Bansal
 
-## Skills 🚀
+I'm an SDE-III and R&D-focused Full-Stack Engineer with 5+ years of experience building software products, AI applications, automation systems, and scalable infrastructure.
 
-### Programming Languages
-- C
-- Java
-- JavaScript
-- PHP
-- Python
-- SQL
-- LaTeX
+I currently work at Neutrinos, where I focus on technical exploration, proof-of-concept development, rapid prototyping, and evaluating architectures for new product capabilities.
 
-### Web Development
-- Bootstrap
-- React.js
-- HTML
-- CSS
+Previously, I worked in R&D at Nokia and as a freelance developer, building enterprise automation, data pipelines, backend systems, web applications, and custom software solutions.
 
-### Development Tools
-- Eclipse
-- VS Code
-- Git
-- Jenkins
-- Cucumber
-- Selenium
-- SSH
+I enjoy exploring ideas by building them, measuring what works, and turning validated solutions into reliable software.
 
-### DevOps and Cloud ☁️
-- Linux Administration
-- Kubernetes
-- Docker
-- AWS
-- DigitalOcean Droplets
-- Linode (Akamai Cloud)
-- Cloudflare Workers
-- Domain DNS
+## 🧭 What I Work On
 
-### Project Management 📊
-- Jira
+- 🤖 AI & LLM Applications
+- 🚀 SaaS & Product Engineering
+- 🏗️ System Design & Backend Architecture
+- 🔧 Automation & ETL Pipelines
+- ⚡ Performance & Scalability
+- ☁️ Cloud, Docker & Kubernetes
+- 📊 Data Platforms & Analytics
+- 🛠️ Developer Tools & Internal Platforms
 
-### Web Servers
-- Nginx
-- Apache Hive
+## 💻 Technical Stack
 
-### Design and Multimedia 🎨
-- Affinity Designer
-- Affinity Photo
-- Photoshop CC
-- Audacity
-- HitFilm
+### Frontend
+React.js, Next.js, JavaScript, TypeScript, HTML, CSS, Tailwind CSS
 
-### Data Handling 📊
-- JSON
-- Regular Expressions
+### Backend
+Node.js, Python, Java, Spring Boot, Express.js
 
-### Mentorship and Teaching 📚
-- Mentorship
-- Teaching Programming Concepts
-- Guidance and Support to Junior Developers
-- Code Reviews
-- Developing Learning Materials
+### Data
+PostgreSQL, ClickHouse, MongoDB, HiveQL, SQL
 
-### Algorithms and Programming Paradigms
-- Algorithms
-- Data Structures
-- Functional Programming
-- Object-Oriented Programming
+### Infrastructure
+Docker, Kubernetes, AWS, DigitalOcean, Linode, Linux, Jenkins, Nginx
 
-Feel free to explore my repositories and projects to gain insight into my work and capabilities. I'm always open to collaboration and new opportunities. Let's connect and build remarkable software together! 🤝
+### Engineering & Observability
+Git, Grafana, Jira, Cucumber, SSH
 
-🌐 Website: [My Portfolio](https://sibansal.dev)
+### AI Engineering
+LLM Applications, Prompt Engineering, Context Engineering, RAG, AI Workflows
 
-📱 Backchannel: [Telegram](https://t.me/sibansal)
+## 🧠 Engineering Interests
 
-Looking forward to connecting with you and exploring new possibilities. Let's create something incredible! 🚀
+I'm particularly interested in:
+
+- System design and distributed systems
+- AI-powered products and engineering workflows
+- Scalable SaaS architectures
+- Automation and high-throughput data processing
+- Performance optimization
+- Developer productivity and reusable engineering systems
+- Exploring emerging technologies through hands-on PoCs
+
+My approach is simple:
+
+Explore → Prototype → Measure → Engineer → Share
+
+I believe the best way to understand a technology or architecture is to build with it, stress-test it, measure the results, and document what you learn.
+
+## 📚 Mentorship
+
+I also enjoy helping junior and early-career developers become stronger software engineers.
+
+I can help with:
+
+- DSA & problem-solving
+- System design fundamentals
+- Full-stack development
+- Code & architecture reviews
+- Project and portfolio reviews
+- SDE interview preparation
+- Career and technical growth
+- Building practical AI projects
+
+The goal isn't just to solve the problem in front of you, but to develop the engineering mindset to solve the next one independently.
+
+## 🚀 For Founders & Businesses
+
+I also work with founders, startups, and businesses on technical challenges such as:
+
+- Technical feasibility & PoC strategy
+- MVP & SaaS architecture
+- AI / LLM product architecture
+- Backend & API design
+- Performance & scalability
+- Automation & data pipelines
+- Architecture and codebase reviews
+- Technology selection & engineering roadmaps
+
+## 🌐 Find Me Online
+
+- 🌐 Portfolio: https://sibansal.dev
+- 📝 Blog: https://blog.sibansal.dev
+- 💼 LinkedIn: https://linkedin.com/in/sibansal
+- 📱 Telegram: https://t.me/sibansal
+- 🎯 Topmate: https://topmate.io/sibansal
+
+I'm always interested in interesting engineering problems, new ideas, technical discussions, and opportunities to build useful software.
+
+Let's build, learn, and engineer something meaningful. 🚀
