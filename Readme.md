@@ -92,7 +92,6 @@ I also work with founders, startups, and businesses on technical challenges such
 - 🌐 Portfolio: https://sibansal.dev
 - 📝 Blog: https://blog.sibansal.dev
 - 💼 LinkedIn: https://linkedin.com/in/sibansal
-- 📱 Telegram: https://t.me/sibansal
 
 I'm always interested in interesting engineering problems, new ideas, technical discussions, and opportunities to build useful software.
 
